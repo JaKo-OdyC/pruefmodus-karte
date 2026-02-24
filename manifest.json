@@ -1,0 +1,24 @@
+{
+  "name": "Pr\u00fcfmodus-Karte",
+  "short_name": "Pr\u00fcfmodus",
+  "description": "Multi-KI-Validierung \u2014 Kurzreferenz mit Prompts zum Kopieren",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f8f8",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
