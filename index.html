@@ -53,7 +53,7 @@
 <div class="container">
 
 <h1>Prüfmodus-Karte</h1>
-<p class="subtitle">Multi-KI-Validierung — Kurzreferenz v1.3.0 | OdyC Corpus Analyzer</p>
+<p class="subtitle">KI-Validierung — Kurzreferenz v1.4.0 | OdyC Corpus Analyzer</p>
 
 <!-- SCHRITT 1: PRÜFMODUS EINSCHALTEN -->
 <div class="card">
@@ -93,10 +93,10 @@ Wenn stattdessen Vorschläge kommen: Modus nicht akzeptiert. Nochmal setzen oder
 <div class="card">
 <h2>Ablauf — In 5 Schritten</h2>
 <ol class="steps">
-  <li><strong>Zwei KIs fragen</strong> — gleiche Frage an verschiedene Modelle (z.B. ChatGPT + Claude)</li>
-  <li><strong>Neues Fenster öffnen</strong> — dritte KI als Prüfer, Prompt oben eingeben</li>
+  <li><strong>Material sammeln</strong> — einen Text, zwei KI-Antworten, oder mehrere Quellen</li>
+  <li><strong>Neues Fenster öffnen</strong> — eine andere KI als Prüfer, Prompt oben eingeben</li>
   <li><strong>Bestätigung abwarten</strong> — erst wenn „Verstanden" kommt, weitermachen</li>
-  <li><strong>Material eingeben</strong> — beide Antworten getrennt, gekennzeichnet (Antwort A / Antwort B)</li>
+  <li><strong>Material eingeben</strong> — gekennzeichnet: Text, Antwort A, Antwort B, Antwort C ...</li>
   <li><strong>Diagnoseauftrag geben</strong> — siehe Schritt 2 unten</li>
 </ol>
 <div class="quote">Die Qualität entsteht nicht durch die KI, sondern durch den Auftrag an sie.</div>
@@ -143,7 +143,7 @@ Wenn stattdessen Vorschläge kommen: Modus nicht akzeptiert. Nochmal setzen oder
     <p style="font-size:0.85rem; color:var(--red)">Kann Prüfmodus nicht halten</p>
   </div>
 </div>
-<p style="font-size:0.85rem; color:var(--grey); margin-top:0.5rem;">Prüf-KI (Z) sollte ein <strong>anderes Modell</strong> sein als die Erzeuger-KIs (X/Y). Grund: Self-Preference Bias <em>(Panickssery et al., NeurIPS 2024)</em>.</p>
+<p style="font-size:0.85rem; color:var(--grey); margin-top:0.5rem;">Die Prüf-KI sollte ein <strong>anderes Modell</strong> sein als die Erzeuger-KI. Auch bei nur einem Text: nicht dasselbe Modell prüfen lassen, das ihn erzeugt hat. Grund: Self-Preference Bias <em>(Panickssery et al., NeurIPS 2024)</em>.</p>
 <div class="quote">KIs unterscheiden sich weniger im Wissen als im Umgang mit Wissen.</div>
 </div>
 
@@ -157,7 +157,8 @@ Wenn stattdessen Vorschläge kommen: Modus nicht akzeptiert. Nochmal setzen oder
 Gegenstand: [WAS GEPRÜFT WERDEN SOLL]
 
 Aufgabe (eine auswählen):
-- Unterschiede zeigen (Was sagt A anders als B?)
+- Prüfen (Was ist auffällig, unklar oder problematisch?)
+- Unterschiede zeigen (Wo weichen die Quellen voneinander ab?)
 - Lücken finden (Was fehlt gegenüber [Referenz]?)
 - Nebeneinander stellen (Strukturierter Vergleich, keine Zusammenführung)
 
@@ -189,14 +190,17 @@ Ein <strong>Container</strong> für ein neues Fenster oder eine andere KI. Enth�
 
 <!-- AUFGABENTYPEN -->
 <div class="card">
-<h2>Drei Aufgabentypen — Beispiele</h2>
-<h3>Unterschiede zeigen</h3>
+<h2>Vier Aufgabentypen — Beispiele</h2>
+<h3>Prüfen (1 Quelle)</h3>
+<p><code>Gegenstand: Ein Schüleraufsatz zum Thema „Nachhaltigkeit in der Logistik". Aufgabe: Prüfen — Was ist auffällig, unklar oder problematisch?</code></p>
+<h3>Unterschiede zeigen (2 Quellen)</h3>
 <p><code>Gegenstand: Zwei Erklärungen zum Thema „Kommissionierung" (A von ChatGPT, B von Claude). Aufgabe: Unterschiede zeigen.</code></p>
-<h3>Lücken finden</h3>
-<p><code>Gegenstand: Zwei KI-Feedbacks zu einem Schüleraufsatz. Aufgabe: Lücken finden — Was sagt A nicht, das B anspricht?</code></p>
-<h3>Nebeneinander stellen</h3>
+<h3>Lücken finden (2 Quellen + Referenz)</h3>
+<p><code>Gegenstand: Zwei KI-Feedbacks zu einem Schüleraufsatz. Referenz: Lehrplan LF6. Aufgabe: Lücken finden — Was fehlt gegenüber dem Lehrplan?</code></p>
+<h3>Nebeneinander stellen (n Quellen)</h3>
 <p><code>Gegenstand: Drei Definitionen von „Logistikkette" (ChatGPT, Claude, Gemini). Aufgabe: Nebeneinander stellen — Wo definieren sie unterschiedlich?</code></p>
-<div class="quote">Die KI vergleicht. Sie entscheidet nicht. Das tun Sie.</div>
+<div class="info-box">Das Prinzip ist immer gleich: Prüfmodus + Diagnoseauftrag + Übergabeprotokoll. Nur die Anzahl der Quellen variiert.</div>
+<div class="quote">Die KI prüft. Sie entscheidet nicht. Das tun Sie.</div>
 </div>
 
 <!-- ESKALATION -->
@@ -225,7 +229,7 @@ Ein <strong>Container</strong> für ein neues Fenster oder eine andere KI. Enth�
 
 <!-- REFERENZ -->
 <div class="ref">
-  <p><strong>Vollständige Referenz:</strong> MV1_node_b.md (v1.1.0) + MV2_skalpell.md (v1.1.0)</p>
+  <p><strong>Vollständige Referenz:</strong> MV1_node_b.md (v1.1.0) + MV2_skalpell.md (v1.1.0) | Karte v1.4.0</p>
   <p><strong>Repository:</strong> <a href="https://github.com/JaKo-OdyC/odyc-monorepo">github.com/JaKo-OdyC/odyc-monorepo</a> — corpus-analyzer/prompts/</p>
   <p><strong>Validiert gegen:</strong> 808 Konversationen / 44.121 Nachrichten | Corpus-Analyse 2026-02-17</p>
   <p>KI-Profile basieren auf beobachteten Tendenzen (MKI-Runs), nicht auf festen Profilen.</p>
